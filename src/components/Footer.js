@@ -9,9 +9,9 @@ export default function Footer() {
           <div>
             <div className="footer-brand">
               <div className="logo-icon" style={{ background: '#f59e0b', borderRadius: '10px', width: '32px', height: '32px', display: 'flex', alignItems: 'center', justifyContent: 'center', fontSize: '16px' }}>🎓</div>
-              Greenfield Academy
+              God's Choice Academy
             </div>
-            <p>Nurturing excellence, building character, and shaping the leaders of tomorrow since 2000.</p>
+            <p>Nurturing excellence, building character, and shaping the leaders of tomorrow since 2016.</p>
           </div>
 
           <div className="footer-col">
@@ -25,25 +25,23 @@ export default function Footer() {
 
           <div className="footer-col">
             <h4>Academics</h4>
+            <p>Nursery</p>
+            <p>Primary</p>
             <p>Junior Secondary</p>
-            <p>Senior Secondary</p>
-            <p>Science Department</p>
-            <p>Arts & Humanities</p>
-            <p>Commercial Studies</p>
           </div>
 
           <div className="footer-col">
             <h4>Contact</h4>
             <p>📍 123 Education Road, Lagos, Nigeria</p>
-            <p>📞 +234 801 234 5678</p>
-            <p>✉️ info@greenfieldacademy.com</p>
-            <p>🕐 Mon–Fri: 7:30am – 4:00pm</p>
+            <p>📞 +234 803 541 7440</p>
+            <p>✉️ info@godschoiceacademy.com</p>
+            <p>🕐 Mon–Fri: 3:30pm – 6:00pm</p>
           </div>
         </div>
 
         <div className="footer-bottom">
-          <p>© {new Date().getFullYear()} Greenfield Academy. All rights reserved.</p>
-          <p>Built with React</p>
+          <p>© {new Date().getFullYear()} God's Choice Academy. All rights reserved.</p>
+          <p>Built by Omoniyi Emmanuel</p>
         </div>
       </div>
     </footer>

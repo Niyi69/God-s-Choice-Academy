@@ -19,7 +19,7 @@ export default function Navbar() {
         <div className="navbar-inner">
           <Link to="/" className="navbar-brand">
             <div className="logo-icon">🎓</div>
-            Greenfield Academy
+            God's Choice Academy
           </Link>
 
           <div className="navbar-links">
