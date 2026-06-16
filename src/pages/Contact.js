@@ -1,10 +1,10 @@
 import React, { useState } from 'react';
 
 const info = [
-  { icon: '📍', bg: '#fee2e2', title: 'Address', text: '123 Education Road, Victoria Island, Lagos, Nigeria' },
-  { icon: '📞', bg: '#dcfce7', title: 'Phone', text: '+234 801 234 5678\n+234 802 345 6789' },
-  { icon: '✉️', bg: '#eff6ff', title: 'Email', text: 'info@greenfieldacademy.com\nadmissions@greenfieldacademy.com' },
-  { icon: '🕐', bg: '#fffbeb', title: 'Office Hours', text: 'Monday – Friday: 7:30am – 4:00pm\nSaturday: 9:00am – 12:00pm' },
+  { icon: '📍', bg: '#fee2e2', title: 'Address', text: '10 Champion Estate, Asese, Ogun state, Nigeria' },
+  { icon: '📞', bg: '#dcfce7', title: 'Phone', text: '+234 803 514 7440\n+234 803 514 7440' },
+  { icon: '✉️', bg: '#eff6ff', title: 'Email', text: 'info@godschoiceacademy.com\nadmissions@godschoiceacademy.com' },
+  { icon: '🕐', bg: '#fffbeb', title: 'Office Hours', text: 'Monday – Friday: 4:00pm – 6:00pm'},
 ];
 
 export default function Contact() {

@@ -32,10 +32,10 @@ export default function Footer() {
 
           <div className="footer-col">
             <h4>Contact</h4>
-            <p>📍 123 Education Road, Lagos, Nigeria</p>
-            <p>📞 +234 803 541 7440</p>
+            <p>📍 10 Champion Estate, Asese, Ogun state, Nigeria</p>
+            <p>📞 +234 803 514 7440</p>
             <p>✉️ info@godschoiceacademy.com</p>
-            <p>🕐 Mon–Fri: 3:30pm – 6:00pm</p>
+            <p>🕐 Mon–Fri: 4:00pm – 6:00pm</p>
           </div>
         </div>
 

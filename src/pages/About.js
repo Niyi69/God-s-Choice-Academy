@@ -24,7 +24,7 @@ export default function About() {
         <span className="badge" style={{ marginBottom: '16px', background: 'rgba(245,158,11,.15)', color: '#fcd34d', border: '1px solid rgba(245,158,11,.25)' }}>
           Our Story
         </span>
-        <h1>About Greenfield Academy</h1>
+        <h1>About God's ChoiceAcademy</h1>
         <p>Learn about our history, mission, and the dedicated team behind our success.</p>
       </div>
 
@@ -33,9 +33,9 @@ export default function About() {
         <div className="container">
           <div className="about-grid">
             <div className="about-text">
-              <span className="badge" style={{ marginBottom: '14px' }}>Founded 2000</span>
+              <span className="badge" style={{ marginBottom: '14px' }}>Founded 2016</span>
               <h2>Building Excellence for Over Two Decades</h2>
-              <p>Greenfield Academy was founded with a singular vision: to create a learning environment where every student can discover their potential and thrive. Over 24 years, we have grown from a small school into one of the most respected educational institutions in the region.</p>
+              <p>God's Choice Academy was founded with a singular vision: to create a learning environment where every student can discover their potential and thrive. Over 24 years, we have grown from a small school into one of the most respected educational institutions in the region.</p>
               <p>We believe education is not just about passing exams — it is about developing well-rounded individuals who are confident, morally sound, and ready to face the challenges of the modern world with skill and integrity.</p>
               <div style={{ marginTop: '28px' }}>
                 <Link to="/admissions" className="btn btn-primary">Apply for Admission</Link>

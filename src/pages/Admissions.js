@@ -37,7 +37,7 @@ export default function Admissions() {
           2024/2025 Session
         </span>
         <h1>Admissions</h1>
-        <p>Join Greenfield Academy and give your child the best start in life.</p>
+        <p>Join God's Choice Academy and give your child the best start in life.</p>
       </div>
 
       {/* PROCESS */}
@@ -78,7 +78,7 @@ export default function Admissions() {
                   </li>
                 ))}
               </ul>
-              <div style={{ background: 'var(--gray-50)', borderRadius: 'var(--radius)', padding: '20px', border: '1px solid var(--gray-200)' }}>
+              {/* <div style={{ background: 'var(--gray-50)', borderRadius: 'var(--radius)', padding: '20px', border: '1px solid var(--gray-200)' }}>
                 <h4 style={{ fontSize: '14px', fontWeight: '700', marginBottom: '8px' }}>📅 Important Dates</h4>
                 <p style={{ fontSize: '13px', color: 'var(--gray-600)', lineHeight: '1.8' }}>
                   Application opens: <strong>Jan 15, 2025</strong><br />
@@ -88,7 +88,7 @@ export default function Admissions() {
                   Resumption: <strong>Sep 8, 2025</strong>
                 </p>
               </div>
-            </div>
+            </div> */}
 
             {/* FORM */}
             <div className="form-card">
@@ -129,7 +129,7 @@ export default function Admissions() {
                       <label>Class Applying For *</label>
                       <select name="class_applying" value={form.class_applying} onChange={handleChange} required>
                         <option value="">-- Select Class --</option>
-                        {['JSS1','JSS2','JSS3','SS1','SS2','SS3'].map(c => <option key={c} value={c}>{c}</option>)}
+                        {['KG','NUR','PRI 1-3','PRI 4-6','JSS1','JSS2','JSS3'].map(c => <option key={c} value={c}>{c}</option>)}
                       </select>
                     </div>
                   </div>
@@ -162,6 +162,7 @@ export default function Admissions() {
                 </form>
               )}
             </div>
+          </div>
           </div>
         </div>
       </section>
