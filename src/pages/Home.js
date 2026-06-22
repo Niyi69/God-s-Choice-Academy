@@ -4,7 +4,7 @@ import { Link } from 'react-router-dom';
 const features = [
   { icon: '📚', color: '#eff6ff', title: 'Strong Academics', desc: 'Rigorous curriculum designed to prepare students for university and professional life with a focus on critical thinking.' },
   { icon: '⚽', color: '#f0fdf4', title: 'Sports & Activities', desc: 'Comprehensive sports programme and over 20 clubs that develop talent, teamwork, and leadership in every student.' },
-  { icon: '🔬', color: '#fefce8', title: 'Science & Technology', desc: 'Fully equipped labs and computer suites ensure our students stay ahead in science, tech, and digital literacy.' },
+  { icon: '🔬', color: '#fefce8', title: 'Parent-Teacher Communication System', desc: 'Keeps parents informed about student progress.' },
   { icon: '🛡️', color: '#fff7ed', title: 'Safe Environment', desc: 'Secure, nurturing campus where every student feels protected, valued, and empowered to reach their potential.' },
 ];
 
@@ -15,9 +15,9 @@ const events = [
 ];
 
 const stats = [
-  { num: '1,200+', label: 'Active Students' },
-  { num: '80+', label: 'Qualified Teachers' },
-  { num: '24', label: 'Years of Excellence' },
+  { num: '30+', label: 'Active Students' },
+  { num: '5+', label: 'Qualified Teachers' },
+  { num: '10', label: 'Years of Excellence' },
   { num: '98%', label: 'Exam Pass Rate' },
 ];
 
@@ -29,7 +29,7 @@ export default function Home() {
         <div className="container">
           <div className="hero-content">
             <div className="hero-eyebrow">
-              <span>★</span> Welcome to Greenfield Academy
+              <span>★</span> Welcome to God's Choice Academy
             </div>
             <h1>
               Shaping Future<br />
@@ -37,7 +37,7 @@ export default function Home() {
               Tomorrow
             </h1>
             <p className="hero-desc">
-              A world-class secondary school committed to academic excellence,
+              A world-class academy committed to academic excellence,
               moral values, and holistic development for every student.
             </p>
             <div className="hero-actions">
@@ -126,8 +126,8 @@ export default function Home() {
       {/* CTA */}
       <section className="cta-banner">
         <div className="container">
-          <h2>Ready to Join Greenfield Academy?</h2>
-          <p>Admissions are open for the 2024/2025 academic session. Secure your child's future today.</p>
+          <h2>Ready to Join God's Choice Academy?</h2>
+          <p>Admissions are open for the 2025/2026 academic session. Secure your child's future today.</p>
           <Link to="/admissions" className="btn btn-gold" style={{ fontSize: '15px', padding: '14px 36px' }}>
             Start Application
           </Link>
